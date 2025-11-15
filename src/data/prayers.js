@@ -1,0 +1,47 @@
+export const prayers = [
+  {
+    name: 'Fajr',
+    icon: '🌅',
+    time: 'Before Sunrise',
+    reward: 'Worth more than the entire world',
+    hadith: '"The two rak\'ahs before Fajr are better than this world and everything in it."',
+    reference: 'Sahih Muslim 725',
+    quantified: 'Better than the world',
+  },
+  {
+    name: 'Dhuhr',
+    icon: '☀️',
+    time: 'After Noon',
+    reward: 'House in Paradise',
+    hadith: '"Whoever prays 12 rak\'ahs daily, a house in Paradise."',
+    reference: 'Sahih Muslim 728',
+    quantified: '1 House in Jannah',
+  },
+  {
+    name: 'Asr',
+    icon: '🌤️',
+    time: 'Late Afternoon',
+    reward: 'Protection from Hellfire',
+    hadith: '"Whoever prays before the sun sets will not enter the Fire."',
+    reference: 'Sahih Muslim 634',
+    quantified: 'Protection from Hell',
+  },
+  {
+    name: 'Maghrib',
+    icon: '🌆',
+    time: 'After Sunset',
+    reward: 'Additional good deeds',
+    hadith: '"Between every two calls to prayer there is a prayer."',
+    reference: 'Sahih al-Bukhari 627',
+    quantified: 'Extra rewards',
+  },
+  {
+    name: 'Isha',
+    icon: '🌙',
+    time: 'After Twilight',
+    reward: 'Half the night in prayer',
+    hadith: '"Isha in congregation = half night. Fajr in congregation = full night."',
+    reference: 'Sahih Muslim 656',
+    quantified: 'Half night reward',
+  }
+];
